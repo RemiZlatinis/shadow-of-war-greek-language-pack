@@ -1,0 +1,102 @@
+{
+  "package": "shadow-of-war-greek",
+  "version": "0.2.0",
+  "built_at": "2026-12-29T17:31:18Z",
+  "placeholder": false,
+  "greek_build_marker": null,
+  "min_greek_entries": 20000,
+  "payloads": {
+    "string.strdb": {
+      "sha256": "1dc74b62d4bf0e5ea8b0c20351ec1e050878e6d2b769747b4e7f25c5e8d5e3e1",
+      "size": 8601998
+    },
+    "string.subtitles.strdb": {
+      "sha256": "dbfdc4513a896a2611b1e5a70b242df6c4caca9dd8a60cfab2cc747924a0bca7",
+      "size": 8304660
+    },
+    "font_latin.embb": {
+      "sha256": "13db4fd94b3fb213fe9a5d41bd7a70753acd9feecab5fccc62c1a23ff7a58774",
+      "size": 9687910
+    },
+    "font_latin.bndl": {
+      "sha256": "96befea0b113ae2f2ad1ca7a6a3c8897913e56e6aa7b0661307ae60f7962d916",
+      "size": 84
+    },
+    "fonts_latin.gfx": {
+      "sha256": "23b17ce03b73e9ae0767712dccfb6b09f1a098eb56c735acf018e5b374f2880c",
+      "size": 9687854
+    }
+  },
+  "strings": {
+    "key_count": 68547,
+    "text_units": 4026797,
+    "text_units_header": 4026797,
+    "exact_end": true,
+    "unique_offsets": 59089,
+    "nonempty": 68142,
+    "greek_entries": 67736,
+    "sorted": true,
+    "duplicate_hashes": 0,
+    "bad_offsets": 0,
+    "unterminated": 0,
+    "bad_utf16": 0,
+    "narrow_rows": 0,
+    "narrow_text_size": 0,
+    "header_size": 28,
+    "file_bytes": 8601998
+  },
+  "subtitles": {
+    "key_count": 68547,
+    "text_units": 3878128,
+    "text_units_header": 3878128,
+    "exact_end": true,
+    "unique_offsets": 59290,
+    "nonempty": 68142,
+    "greek_entries": 53080,
+    "sorted": true,
+    "duplicate_hashes": 0,
+    "bad_offsets": 0,
+    "unterminated": 0,
+    "bad_utf16": 0,
+    "narrow_rows": 0,
+    "narrow_text_size": 0,
+    "header_size": 28,
+    "file_bytes": 8304660
+  },
+  "font": {
+    "file_bytes": 9687910,
+    "wrapper_magic": "EMBB",
+    "wrapper_version": 5,
+    "wrapper_path": "interface\\fonts\\fonts_latin.gfx",
+    "gfx_offset": 56,
+    "nominal_size": 9687854,
+    "nominal_size_matches": true,
+    "gfx_version": 9,
+    "gfx_bytes": 9687854,
+    "gfx_internal_size": 9687854,
+    "gfx_internal_size_ok": true,
+    "gfx_magic_ok": true
+  },
+  "warnings": [],
+  "tools": {
+    "install.sh": "904c9995c1e7a0fc00f36a6c0904dbc4feb22a471904400fc501d577c6a1b207",
+    "tools/sow_install.py": "36db4755eb89fc20443040bbfd981b3bc9ee47bc1c0c841e80d869c18addba35"
+  },
+  "bndl": {
+    "file_bytes": 84,
+    "version": 6,
+    "ptr_off": 56,
+    "count": 1,
+    "nominal_size": 9687854,
+    "asset_path": "interface\\fonts\\fonts_latin.gfx",
+    "bundle_type": "Bundles/Types:UI_Font"
+  },
+  "gfx": {
+    "file_bytes": 9687854,
+    "gfx_version": 9,
+    "gfx_bytes": 9687854,
+    "gfx_internal_size": 9687854,
+    "gfx_internal_size_ok": true,
+    "gfx_magic_ok": true
+  }
+}

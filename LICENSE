@@ -1,0 +1,51 @@
+MIT License
+
+Copyright (c) 2026 Shadow of War Greek localization contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---------------------------------------------------------------------------
+Scope note
+
+This MIT license covers the installer, checker, uninstaller and build/test
+scripts in this package (install.sh, tools/).
+
+The mod payloads are fan-made, non-commercial derivatives and are provided for
+personal use with a legally owned copy of Middle-earth: Shadow of War —
+Definitive Edition (Steam app 356190). They are not affiliated with or
+endorsed by Monolith Productions, Warner Bros. Games, Middle-earth Enterprises
+or Valve:
+
+- payload/string.strdb: our Greek fan translation of the game's English string
+  table, shipped as a raw SKDB v9 table. The English source table (public
+  ImHex-Patterns fixture) and translation shards are not included; see
+  CREDITS.md for provenance.
+- payload/font_latin.embb, payload/font_latin.bndl, payload/fonts_latin.gfx:
+  our rebuilt font payloads derived from a public Vietnamese fan-patch font
+  (itself derived from the game's font), with Greek/Hebrew/punctuation glyphs
+  added from the DejaVu fonts. DejaVu is distributed under the Bitstream Vera
+  Fonts license; the required notice and attribution are reproduced in
+  CREDITS.md and apply to the merged glyph outlines in these payloads.
+
+No game files, stock archive dumps, English source tables, executables, FFDec
+binaries or third-party fan-patch installers are included. Middle-earth:
+Shadow of War and all related marks and assets belong to their respective
+owners. This project is not affiliated with or endorsed by them. Use at your
+own risk; the authors are not liable for any damage or data loss. Back up your
+game files (the installer backs up x64/default.archcfg automatically).
