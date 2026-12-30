@@ -1,18 +1,18 @@
 {
   "package": "shadow-of-war-greek",
-  "version": "0.2.0",
-  "built_at": "2026-12-29T17:31:18Z",
+  "version": "0.3.0",
+  "built_at": "2026-12-30T17:32:53Z",
   "placeholder": false,
   "greek_build_marker": null,
   "min_greek_entries": 20000,
   "payloads": {
     "string.strdb": {
-      "sha256": "1dc74b62d4bf0e5ea8b0c20351ec1e050878e6d2b769747b4e7f25c5e8d5e3e1",
-      "size": 8601998
+      "sha256": "c9b25472455c4923eba055342fc1e473555e7785cad1c0d02137d79378adeab7",
+      "size": 8604138
     },
     "string.subtitles.strdb": {
-      "sha256": "dbfdc4513a896a2611b1e5a70b242df6c4caca9dd8a60cfab2cc747924a0bca7",
-      "size": 8304660
+      "sha256": "35e7e06a6d7393a594807335088a4298eb06942abcf1dc09043dd09b066632ab",
+      "size": 8304588
     },
     "font_latin.embb": {
       "sha256": "13db4fd94b3fb213fe9a5d41bd7a70753acd9feecab5fccc62c1a23ff7a58774",
@@ -29,12 +29,12 @@
   },
   "strings": {
     "key_count": 68547,
-    "text_units": 4026797,
-    "text_units_header": 4026797,
+    "text_units": 4027867,
+    "text_units_header": 4027867,
     "exact_end": true,
-    "unique_offsets": 59089,
+    "unique_offsets": 59080,
     "nonempty": 68142,
-    "greek_entries": 67736,
+    "greek_entries": 67735,
     "sorted": true,
     "duplicate_hashes": 0,
     "bad_offsets": 0,
@@ -43,14 +43,14 @@
     "narrow_rows": 0,
     "narrow_text_size": 0,
     "header_size": 28,
-    "file_bytes": 8601998
+    "file_bytes": 8604138
   },
   "subtitles": {
     "key_count": 68547,
-    "text_units": 3878128,
-    "text_units_header": 3878128,
+    "text_units": 3878092,
+    "text_units_header": 3878092,
     "exact_end": true,
-    "unique_offsets": 59290,
+    "unique_offsets": 59284,
     "nonempty": 68142,
     "greek_entries": 53080,
     "sorted": true,
@@ -61,7 +61,7 @@
     "narrow_rows": 0,
     "narrow_text_size": 0,
     "header_size": 28,
-    "file_bytes": 8304660
+    "file_bytes": 8304588
   },
   "font": {
     "file_bytes": 9687910,
@@ -80,7 +80,7 @@
   "warnings": [],
   "tools": {
     "install.sh": "904c9995c1e7a0fc00f36a6c0904dbc4feb22a471904400fc501d577c6a1b207",
-    "tools/sow_install.py": "36db4755eb89fc20443040bbfd981b3bc9ee47bc1c0c841e80d869c18addba35"
+    "tools/sow_install.py": "a3590ba8557c5d5aeeb459e9ee323db15713a2f5d2ff2a5e5b3864c5d333395e"
   },
   "bndl": {
     "file_bytes": 84,

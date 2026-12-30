@@ -1,7 +1,7 @@
 # Credits, provenance and licenses
 
 Fan-made Greek (el-GR) text localization for *Middle-earth: Shadow of War — Definitive Edition*
-(Steam app 356190, game version 1.21), built `2026-12-29T17:31:18Z`. Fan-made and non-commercial,
+(Steam app 356190, game version 1.21), built `2026-12-30T17:32:53Z`. Fan-made and non-commercial,
 provided for personal use with a legally owned copy of the game. Not affiliated with, sponsored by
 or endorsed by Monolith Productions, Warner Bros. Games, Middle-earth Enterprises or Valve. The
 game and all of its assets remain the property of their respective owners.
@@ -20,7 +20,7 @@ shards.
 
 - Greek translation of `68547` keys: `68142` non-empty English source entries are
   translated (100% coverage of non-empty source strings; 405 empty-source keys stay empty),
-  `59089` unique texts, `67736` entries contain Greek letters. English voice
+  `59080` unique texts, `67735` entries contain Greek letters. English voice
   audio, textures, videos and gameplay files are untouched.
 - **English source (not redistributed here)**: official stock English string table
   `database\string\enus\string.strdb` (Steam 1.21 shape), public fixture from
