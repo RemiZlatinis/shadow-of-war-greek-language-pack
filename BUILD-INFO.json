@@ -1,18 +1,18 @@
 {
   "package": "shadow-of-war-greek",
-  "version": "0.3.2",
-  "built_at": "2027-01-01T17:58:42Z",
+  "version": "0.3.3",
+  "built_at": "2027-01-01T20:58:52Z",
   "placeholder": false,
   "greek_build_marker": null,
   "min_greek_entries": 20000,
   "payloads": {
     "string.strdb": {
-      "sha256": "16fa5db07b85ab6019307b8f5217e06f2125067d86e50e8fd002e1fdcd79a70c",
-      "size": 8604056
+      "sha256": "853290ab3ae00d2eb0875a7618780c551021f7271d0520314168bc72d73a4a25",
+      "size": 8604134
     },
     "string.subtitles.strdb": {
-      "sha256": "b71736c384431206d818ff0bbc2ae21fbcbfef4cf01ecf8831a2b5f7252eb42f",
-      "size": 8304538
+      "sha256": "c72e186b4e2afa31152a0379bf52bbdfab597bc0ff9ff78a45ad1e642f1d0fd2",
+      "size": 8304614
     },
     "font_latin.embb": {
       "sha256": "a9e0869b0374b7b7bf891c8ecc24fac02d21b8b9f3ce0b75bab56f8c591763e8",
@@ -29,8 +29,8 @@
   },
   "strings": {
     "key_count": 68547,
-    "text_units": 4027826,
-    "text_units_header": 4027826,
+    "text_units": 4027865,
+    "text_units_header": 4027865,
     "exact_end": true,
     "unique_offsets": 59080,
     "nonempty": 68142,
@@ -43,12 +43,12 @@
     "narrow_rows": 0,
     "narrow_text_size": 0,
     "header_size": 28,
-    "file_bytes": 8604056
+    "file_bytes": 8604134
   },
   "subtitles": {
     "key_count": 68547,
-    "text_units": 3878067,
-    "text_units_header": 3878067,
+    "text_units": 3878105,
+    "text_units_header": 3878105,
     "exact_end": true,
     "unique_offsets": 59284,
     "nonempty": 68142,
@@ -61,7 +61,7 @@
     "narrow_rows": 0,
     "narrow_text_size": 0,
     "header_size": 28,
-    "file_bytes": 8304538
+    "file_bytes": 8304614
   },
   "font": {
     "file_bytes": 9687819,
@@ -80,7 +80,7 @@
   "warnings": [],
   "tools": {
     "install.sh": "904c9995c1e7a0fc00f36a6c0904dbc4feb22a471904400fc501d577c6a1b207",
-    "tools/sow_install.py": "87eacd5ed56a5fa1584d0dd0656d79cc5192063b880c0e1f6f6addf3db3336f2"
+    "tools/sow_install.py": "1ccb2963a4218586e71ed37a2124dbe1db709dc6a485affcebc214c958a74824"
   },
   "bndl": {
     "file_bytes": 84,
