@@ -29,14 +29,14 @@ included. See `CREDITS.md`, `LICENSE` and `payload/SHA256SUMS`.
 | `install.sh` | One-command installer / checker / uninstaller (calls `tools/sow_install.py`) |
 | `tools/sow_install.py` | Installer logic (Python 3 stdlib only) |
 | `payload/string.strdb` | Full Greek string table, raw SKDB v9 (`68547` keys, `67735` entries contain Greek letters, `59080` unique texts) |
-| `payload/string.subtitles.strdb` | Subtitles & dialogue mixed table, raw SKDB v9 (`53080` of `68142` non-empty key entries contain Greek letters; other entries are English; `8304588` bytes) |
+| `payload/string.subtitles.strdb` | Subtitles & dialogue mixed table, raw SKDB v9 (`53080` of `68142` non-empty key entries contain Greek letters; other entries are English; `8304584` bytes) |
 | `payload/font_latin.embb` | Wrapped font: EMBB v5 header + Scaleform GFX v9 (`9687854` bytes GFX) |
 | `payload/font_latin.bndl` | Font asset manifest (BNDL v6, 84 bytes) |
 | `payload/fonts_latin.gfx` | Raw Scaleform GFX v9 font, same bytes as inside the `.embb` (raw overlay route) |
 | `payload/SHA256SUMS` | SHA-256 of every payload (verified before every install) |
 | `README.md`, `LICENSE`, `CREDITS.md`, `BUILD-INFO.json` | Docs, credits, license, build record |
 
-Version `0.3.0`, built `2026-12-30T17:32:53Z`.
+Version `0.3.1`, built `2027-01-01T16:08:42Z`.
 
 ## Requirements
 
