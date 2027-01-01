@@ -1,36 +1,36 @@
 {
   "package": "shadow-of-war-greek",
-  "version": "0.3.1",
-  "built_at": "2027-01-01T16:08:42Z",
+  "version": "0.3.2",
+  "built_at": "2027-01-01T17:58:42Z",
   "placeholder": false,
   "greek_build_marker": null,
   "min_greek_entries": 20000,
   "payloads": {
     "string.strdb": {
-      "sha256": "b3912e8de634beb2db3a14435a678f2bcb3e783da32c56c4ee0f8180a8ca61d2",
-      "size": 8604126
+      "sha256": "16fa5db07b85ab6019307b8f5217e06f2125067d86e50e8fd002e1fdcd79a70c",
+      "size": 8604056
     },
     "string.subtitles.strdb": {
-      "sha256": "71e12aa754c4bf2f254e40f52b0d2ba908c72f0d1fbf326e4bcca5780d9298e2",
-      "size": 8304584
+      "sha256": "b71736c384431206d818ff0bbc2ae21fbcbfef4cf01ecf8831a2b5f7252eb42f",
+      "size": 8304538
     },
     "font_latin.embb": {
-      "sha256": "13db4fd94b3fb213fe9a5d41bd7a70753acd9feecab5fccc62c1a23ff7a58774",
-      "size": 9687910
+      "sha256": "a9e0869b0374b7b7bf891c8ecc24fac02d21b8b9f3ce0b75bab56f8c591763e8",
+      "size": 9687819
     },
     "font_latin.bndl": {
-      "sha256": "96befea0b113ae2f2ad1ca7a6a3c8897913e56e6aa7b0661307ae60f7962d916",
+      "sha256": "5bafc7675ffc3bd69c7c60f7a5bc5f5277830c4d0ebd445dbf0da7d2a3149d9e",
       "size": 84
     },
     "fonts_latin.gfx": {
-      "sha256": "23b17ce03b73e9ae0767712dccfb6b09f1a098eb56c735acf018e5b374f2880c",
-      "size": 9687854
+      "sha256": "cf61b61cf15b5e6ae23e533351a83738832bd6f22bec36ae52a416f5a06eebc1",
+      "size": 9687763
     }
   },
   "strings": {
     "key_count": 68547,
-    "text_units": 4027861,
-    "text_units_header": 4027861,
+    "text_units": 4027826,
+    "text_units_header": 4027826,
     "exact_end": true,
     "unique_offsets": 59080,
     "nonempty": 68142,
@@ -43,12 +43,12 @@
     "narrow_rows": 0,
     "narrow_text_size": 0,
     "header_size": 28,
-    "file_bytes": 8604126
+    "file_bytes": 8604056
   },
   "subtitles": {
     "key_count": 68547,
-    "text_units": 3878090,
-    "text_units_header": 3878090,
+    "text_units": 3878067,
+    "text_units_header": 3878067,
     "exact_end": true,
     "unique_offsets": 59284,
     "nonempty": 68142,
@@ -61,41 +61,41 @@
     "narrow_rows": 0,
     "narrow_text_size": 0,
     "header_size": 28,
-    "file_bytes": 8304584
+    "file_bytes": 8304538
   },
   "font": {
-    "file_bytes": 9687910,
+    "file_bytes": 9687819,
     "wrapper_magic": "EMBB",
     "wrapper_version": 5,
     "wrapper_path": "interface\\fonts\\fonts_latin.gfx",
     "gfx_offset": 56,
-    "nominal_size": 9687854,
+    "nominal_size": 9687763,
     "nominal_size_matches": true,
     "gfx_version": 9,
-    "gfx_bytes": 9687854,
-    "gfx_internal_size": 9687854,
+    "gfx_bytes": 9687763,
+    "gfx_internal_size": 9687763,
     "gfx_internal_size_ok": true,
     "gfx_magic_ok": true
   },
   "warnings": [],
   "tools": {
     "install.sh": "904c9995c1e7a0fc00f36a6c0904dbc4feb22a471904400fc501d577c6a1b207",
-    "tools/sow_install.py": "fbff5b33db4ad684ef9b93b2b7ce1d1f5353c6a149200f6acec82ad282a99c08"
+    "tools/sow_install.py": "87eacd5ed56a5fa1584d0dd0656d79cc5192063b880c0e1f6f6addf3db3336f2"
   },
   "bndl": {
     "file_bytes": 84,
     "version": 6,
     "ptr_off": 56,
     "count": 1,
-    "nominal_size": 9687854,
+    "nominal_size": 9687763,
     "asset_path": "interface\\fonts\\fonts_latin.gfx",
     "bundle_type": "Bundles/Types:UI_Font"
   },
   "gfx": {
-    "file_bytes": 9687854,
+    "file_bytes": 9687763,
     "gfx_version": 9,
-    "gfx_bytes": 9687854,
-    "gfx_internal_size": 9687854,
+    "gfx_bytes": 9687763,
+    "gfx_internal_size": 9687763,
     "gfx_internal_size_ok": true,
     "gfx_magic_ok": true
   }

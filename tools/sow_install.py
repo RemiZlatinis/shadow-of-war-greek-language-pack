@@ -37,7 +37,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-VERSION = "0.3.1"
+VERSION = "0.3.2"
 TOOL_NAME = "shadow-of-war-greek"
 
 # Never leave __pycache__/*.pyc inside the package folder or the game folder.
