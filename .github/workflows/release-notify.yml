@@ -1,0 +1,86 @@
+name: Notify Ellinify catalog
+
+# Fires when a language-pack release is published:
+#  1. makes sure the Ellinify-consumable `<payload-id>-<version>.zip` asset is
+#     attached to the release (builds it from the tagged repo if missing);
+#  2. dispatches `catalog-sync.yml` in RemiZlatinis/ellinify so the catalog is
+#     updated immediately instead of waiting for the 30-minute schedule.
+#
+# Requires repository secret ELLINIFY_SYNC_TOKEN: a token with `workflow`
+# permission on RemiZlatinis/ellinify (the default GITHUB_TOKEN is scoped to
+# this repository and cannot dispatch workflows in another repo).
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to process (e.g. v0.3.2). Empty = latest release."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: notify-ellinify
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    name: Ensure zip asset and trigger Ellinify sync
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Resolve release tag
+        id: rel
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EVENT_TAG: ${{ github.event.release.tag_name }}
+          INPUT_TAG: ${{ inputs.tag }}
+        run: |
+          set -euo pipefail
+          TAG="${EVENT_TAG:-$INPUT_TAG}"
+          if [ -z "$TAG" ]; then
+            TAG="$(gh release view --json tagName --jq .tagName)"
+          fi
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "Resolved release tag: $TAG"
+
+      - name: Checkout release tag
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ steps.rel.outputs.tag }}
+
+      - name: Ensure Ellinify zip asset exists
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.rel.outputs.tag }}
+          PAYLOAD_ID: shadow-of-war-greek
+        run: |
+          set -euo pipefail
+          VERSION="${TAG#v}"
+          ARCHIVE="${PAYLOAD_ID}-${VERSION}.zip"
+          if gh release view "$TAG" --json assets --jq '.assets[].name' | grep -Fxq "$ARCHIVE"; then
+            echo "Asset $ARCHIVE already attached to $TAG; nothing to build."
+            exit 0
+          fi
+          echo "Building $ARCHIVE from the repository at $TAG..."
+          zip -r -X "/tmp/$ARCHIVE" . -x '.git/*' '.git'
+          gh release upload "$TAG" "/tmp/$ARCHIVE"
+          echo "Uploaded $ARCHIVE to release $TAG."
+
+      - name: Trigger Ellinify catalog sync
+        env:
+          GH_TOKEN: ${{ secrets.ELLINIFY_SYNC_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "${GH_TOKEN:-}" ]; then
+            echo "::error::ELLINIFY_SYNC_TOKEN secret is not set; cannot dispatch the Ellinify catalog sync."
+            exit 1
+          fi
+          gh workflow run catalog-sync.yml \
+            --repo RemiZlatinis/ellinify \
+            --ref main
+          echo "Dispatched catalog-sync.yml to RemiZlatinis/ellinify."
